@@ -1,5 +1,7 @@
 # Adrian (Chi Yin Ning)
 
+![Prompt engineering + AI-assisted development](https://readme-typing-svg.demolab.com/?font=Fira%20Code&size=17&duration=2800&color=5287C4&repeat=false&vCenter=true&width=490&height=32&lines=Prompt%20engineering%20%2B%20AI-assisted%20development)
+
 I'm an MEng Computer Science with Artificial Intelligence student at the University of Southampton. I'm interested in **prompt engineering and AI-assisted development**, especially how coding agents can help turn a product idea into a working prototype. I build Android apps and web tools and have hands-on experience with Windows 11 deployments and ServiceNow asset reconciliation.
 
 ## Selected projects
