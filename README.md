@@ -33,3 +33,7 @@ In this university team project, I integrated electricity grid data into a JavaF
 ## In development
 
 **Chaos Composer** is a university team project where players pass a beat around, remix it in the browser, and replay how it changed. The team designed the backend around Python Azure Functions for round coordination, Cosmos DB for beat versions, and SignalR for round notifications.
+
+## Contribution activity
+
+<img src="assets/contribution-snake.svg" width="480" alt="Animated snake crossing a snapshot of my GitHub contributions">
