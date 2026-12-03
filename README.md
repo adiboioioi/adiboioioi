@@ -36,4 +36,7 @@ In this university team project, I integrated electricity grid data into a JavaF
 
 ## Contribution activity
 
-<img src="assets/contribution-snake.svg" width="480" alt="Animated snake crossing a snapshot of my GitHub contributions">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://adiboioioi.github.io/adiboioioi/contribution-snake-dark.svg">
+  <img src="https://adiboioioi.github.io/adiboioioi/contribution-snake.svg" width="480" alt="Animated snake crossing my GitHub contribution grid">
+</picture>
