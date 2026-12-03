@@ -1,16 +1,33 @@
-## Hi there 👋
+# Adrian (Chi Yin Ning)
 
-<!--
-**adiboioioi/adiboioioi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MEng Computer Science with Artificial Intelligence student at the University of Southampton. I'm interested in **prompt engineering and AI-assisted development**, especially how coding agents can help turn a product idea into a working prototype. I build Android apps and web tools and have hands-on experience with Windows 11 deployments and ServiceNow asset reconciliation.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Client Finder · Lead review dashboard
+
+I used AI coding assistants extensively to build and iterate on this Node.js prototype. The live demo lets you filter fictional leads, inspect the audit findings behind each score, and open a sample website concept. The repo includes tests for scoring, filters, previews, and HTTP routes.
+
+[Try the live demo](https://adiboioioi.github.io/client-finder-demo/) · [Read the code](https://github.com/adiboioioi/client-finder-demo)
+
+### Days Together · Android photo journal
+
+A bilingual Android journal with a local photo timeline and passphrase-protected backups. I used AI coding assistants extensively during implementation. The portfolio includes a walkthrough with fictional entries and selected Java excerpts on storage, Android's photo picker, and backup key derivation.
+
+[Watch the walkthrough and read the engineering notes](https://github.com/adiboioioi/days-together-portfolio)
+
+### Spotify Mini Player · Unofficial Android prototype
+
+An AI-assisted Jetpack Compose prototype that controls Spotify playback through the App Remote SDK. It supports portrait and landscape layouts and adapts its background colour to the current album artwork.
+
+[See the interface and source](https://github.com/adiboioioi/spotify-mini-player-android)
+
+### Lumen · Home energy management
+
+In this university team project, I integrated electricity grid data into a JavaFX energy-mix chart and built a solar forecast panel.
+
+[View the team repository](https://github.com/TharunSelva/Lumen) · [See my grid chart contribution](https://github.com/TharunSelva/Lumen/commit/ec362c46d539ec49a6d68d46d4d957bc5865184f)
+
+## In development
+
+**Chaos Composer** is a university team project where players pass a beat around, remix it in the browser, and replay how it changed. The team designed the backend around Python Azure Functions for round coordination, Cosmos DB for beat versions, and SignalR for round notifications.
