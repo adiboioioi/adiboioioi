@@ -8,7 +8,7 @@ I'm an MEng Computer Science with Artificial Intelligence student at the Univers
 
 ### Client Finder · Lead review dashboard
 
-I used AI coding assistants extensively to build and iterate on this Node.js prototype. The live demo lets you filter fictional leads, inspect the audit findings behind each score, and open a sample website concept. The repo includes tests for scoring, filters, previews, and HTTP routes.
+I built Client Finder with AI coding assistants for Studio by Adi to review local businesses for website redesign opportunities. The Node.js demo uses fictional Hampshire businesses. Visitors can filter leads, see how individual audit findings contribute to each score, and open a sample website concept. I redesigned the dashboard around the evidence and added GSAP transitions that respect reduced-motion preferences. Tests cover scoring, filters, previews and HTTP routes.
 
 [Try the live demo](https://adiboioioi.github.io/client-finder-demo/) · [Read the code](https://github.com/adiboioioi/client-finder-demo)
 
