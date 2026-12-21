@@ -6,6 +6,25 @@ I study Computer Science with Artificial Intelligence (MEng) at the University o
 
 At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and reconciled around 100 asset records in ServiceNow.
 
+### Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=azure" alt="Azure" title="Azure" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=haskell" alt="Haskell" title="Haskell" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" title="Jupyter" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="40" height="40">
+  <img src="https://cdn.simpleicons.org/ollama/181717/white" alt="Ollama" title="Ollama" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="40" height="40">
+</p>
+
 ## Contributions
 
 <picture>
