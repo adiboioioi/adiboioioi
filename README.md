@@ -27,7 +27,7 @@ At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and re
 
 ### IDEs and tools I like
 
-[![VS Code](https://img.shields.io/badge/VS%20Code-0066B8?style=for-the-badge)](https://code.visualstudio.com/) [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-6335B5?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/) [![Codex](https://img.shields.io/badge/Codex-303444?style=for-the-badge)](https://openai.com/codex/) [![Antigravity](https://img.shields.io/badge/Antigravity-185ABC?style=for-the-badge)](https://antigravity.google/) [![Claude Code](https://img.shields.io/badge/Claude%20Code-A5462D?style=for-the-badge&logo=claude&logoColor=white)](https://www.anthropic.com/claude-code)
+[![VS Code](assets/tool-badges/vscode.svg)](https://code.visualstudio.com/) [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-6335B5?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/) [![Codex](assets/tool-badges/codex.svg)](https://openai.com/codex/) [![Antigravity](assets/tool-badges/antigravity.svg)](https://antigravity.google/) [![Claude Code](assets/tool-badges/claudecode.svg)](https://www.anthropic.com/claude-code)
 
 ## Contributions
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" viewBox="0 0 130 28" role="img" aria-label="Antigravity">
+  <title>Antigravity</title>
+  <!-- Logo sourced from Lobe Icons. -->
+  <rect width="130" height="28" fill="#185ABC"/>
+  <svg x="8" y="6" width="16" height="16" viewBox="0 0 24 24" fill="#fff">
+    <path d="M21.751 22.607c1.34 1.005 3.35.335 1.508-1.508C17.73 15.74 18.904 1 12.037 1 5.17 1 6.342 15.74.815 21.1c-2.01 2.009.167 2.511 1.507 1.506 5.192-3.517 4.857-9.714 9.715-9.714 4.857 0 4.522 6.197 9.714 9.715z"/>
+  </svg>
+  <text x="31" y="18" fill="#fff" font-family="Verdana, Geneva, sans-serif" font-size="10" font-weight="bold" letter-spacing="1.1">ANTIGRAVITY</text>
+</svg>
