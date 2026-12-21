@@ -1,42 +1,50 @@
-# Adrian (Chi Yin Ning)
+# Chi Yin Ning (Adrian)
 
 ![Prompt engineering + AI-assisted development](https://readme-typing-svg.demolab.com/?font=Fira%20Code&size=17&duration=2800&color=5287C4&repeat=false&vCenter=true&width=490&height=32&lines=Prompt%20engineering%20%2B%20AI-assisted%20development)
 
-I'm an MEng Computer Science with Artificial Intelligence student at the University of Southampton. I'm interested in **prompt engineering and AI-assisted development**, especially how coding agents can help turn a product idea into a working prototype. I build Android apps and web tools and have hands-on experience with Windows 11 deployments and ServiceNow asset reconciliation.
+I study Computer Science with Artificial Intelligence (MEng) at the University of Southampton. I build Android apps and web tools, and I’m interested in how coding agents can help me test ideas quickly.
 
-## Selected projects
+At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and reconciled around 100 asset records in ServiceNow.
 
-### Client Finder · Lead review dashboard
-
-I used AI coding assistants extensively to build and iterate on this Node.js prototype. The live demo lets you filter fictional leads, inspect the audit findings behind each score, and open a sample website concept. The repo includes tests for scoring, filters, previews, and HTTP routes.
-
-[Try the live demo](https://adiboioioi.github.io/client-finder-demo/) · [Read the code](https://github.com/adiboioioi/client-finder-demo)
-
-### Days Together · Android photo journal
-
-A bilingual Android journal with a local photo timeline and passphrase-protected backups. I used AI coding assistants extensively during implementation. The portfolio includes a walkthrough with fictional entries and selected Java excerpts on storage, Android's photo picker, and backup key derivation.
-
-[Watch the walkthrough and read the engineering notes](https://github.com/adiboioioi/days-together-portfolio)
-
-### Spotify Mini Player · Unofficial Android prototype
-
-An AI-assisted Jetpack Compose prototype that controls Spotify playback through the App Remote SDK. It supports portrait and landscape layouts and adapts its background colour to the current album artwork.
-
-[See the interface and source](https://github.com/adiboioioi/spotify-mini-player-android)
-
-### Lumen · Home energy management
-
-In this university team project, I integrated electricity grid data into a JavaFX energy-mix chart and built a solar forecast panel.
-
-[View the team repository](https://github.com/TharunSelva/Lumen) · [See my grid chart contribution](https://github.com/TharunSelva/Lumen/commit/ec362c46d539ec49a6d68d46d4d957bc5865184f)
-
-## In development
-
-**Chaos Composer** is a university team project where players pass a beat around, remix it in the browser, and replay how it changed. The team designed the backend around Python Azure Functions for round coordination, Cosmos DB for beat versions, and SignalR for round notifications.
-
-## Contribution activity
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://adiboioioi.github.io/adiboioioi/contribution-snake-dark.svg">
-  <img src="https://adiboioioi.github.io/adiboioioi/contribution-snake.svg" width="480" alt="Animated snake crossing my GitHub contribution grid">
+  <img src="https://adiboioioi.github.io/adiboioioi/contribution-snake.svg" width="100%" alt="Animated snake crossing my GitHub contribution grid">
 </picture>
+
+### [Lumen](https://github.com/adiboioioi/Lumen) · Home energy dashboard
+
+![Java](https://img.shields.io/badge/Java-486F94?style=flat) ![JavaFX](https://img.shields.io/badge/JavaFX-475569?style=flat) ![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=flat) ![JUnit](https://img.shields.io/badge/JUnit-475569?style=flat)
+
+Our five-person team built a JavaFX app to help households understand their electricity use. I built a chart that compares the household’s energy mix with the grid’s, added a solar forecast panel and wrote JUnit tests for the insights engine.
+
+[My 46 project commits](https://github.com/adiboioioi/Lumen/commits/66f308e5696cbd751fcc62b15d7ac7104bfb007d/?author=adiboioioi) · [Energy mix chart](https://github.com/adiboioioi/Lumen/commit/c61a5cef2b685602c59c32e9d3671c7eeb3f5ce6) · [Solar forecast](https://github.com/adiboioioi/Lumen/commit/2620b3bcacd1f942326c39b67a15ad23693165a9) · [JUnit tests](https://github.com/adiboioioi/Lumen/commit/075ece7a951f8f4b7e17a224a3900f9de230f288)
+
+## Personal projects
+
+I used AI coding assistants extensively to build and refine these three prototypes.
+
+### [Client Finder](https://github.com/adiboioioi/client-finder-demo) · Lead review dashboard
+
+![Node.js](https://img.shields.io/badge/Node.js-486F94?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-475569?style=flat)
+
+What puts one lead ahead of another? [Try the dashboard](https://adiboioioi.github.io/client-finder-demo/) to filter fictional leads, inspect the website audit behind each score and preview a proposed redesign. The repository includes tests for scoring, filters and HTTP routes.
+
+### [Days Together](https://github.com/adiboioioi/days-together-portfolio) · Photo journal
+
+![Android](https://img.shields.io/badge/Android-486F94?style=flat) ![Java](https://img.shields.io/badge/Java-486F94?style=flat)
+
+A bilingual photo journal that keeps entries on the device and protects backups with a passphrase. The walkthrough uses fictional entries, and the Java excerpts show how the app handles photo selection, storage and backups.
+
+### [Spotify Mini Player](https://github.com/adiboioioi/spotify-mini-player-android) · Android playback controls
+
+![Kotlin](https://img.shields.io/badge/Kotlin-486F94?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-475569?style=flat)
+
+An unofficial Android remote for Spotify. The controls reflow when you rotate the phone, and the background adapts to the album artwork. Playback runs through Spotify’s App Remote SDK.
+
+---
+
+**[Chaos Composer](https://github.com/adiboioioi/ChaosComposer)** ![In development](https://img.shields.io/badge/In%20development-486F94?style=flat)
+
+In this university project, our team is building a multiplayer music game. Players take turns remixing a beat in the browser, then replay each version to hear what changed.
