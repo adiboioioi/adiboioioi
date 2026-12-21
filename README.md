@@ -25,6 +25,10 @@ At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and re
   <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="40" height="40">
 </p>
 
+### IDEs and tools I like
+
+[![VS Code](https://img.shields.io/badge/VS%20Code-0066B8?style=for-the-badge)](https://code.visualstudio.com/) [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-6335B5?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/) [![Codex](https://img.shields.io/badge/Codex-303444?style=for-the-badge)](https://openai.com/codex/) [![Antigravity](https://img.shields.io/badge/Antigravity-185ABC?style=for-the-badge)](https://antigravity.google/) [![Claude Code](https://img.shields.io/badge/Claude%20Code-A5462D?style=for-the-badge&logo=claude&logoColor=white)](https://www.anthropic.com/claude-code)
+
 ## Contributions
 
 <picture>
@@ -34,7 +38,7 @@ At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and re
 
 ### [Lumen](https://github.com/adiboioioi/Lumen) · Home energy dashboard
 
-![Java](https://img.shields.io/badge/Java-486F94?style=flat) ![JavaFX](https://img.shields.io/badge/JavaFX-475569?style=flat) ![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=flat) ![JUnit](https://img.shields.io/badge/JUnit-475569?style=flat)
+![Java](https://img.shields.io/badge/Java-A33F20?style=flat) ![JavaFX](https://img.shields.io/badge/JavaFX-186A85?style=flat) ![REST APIs](https://img.shields.io/badge/REST%20APIs-325CA6?style=flat) ![JUnit](https://img.shields.io/badge/JUnit-227344?style=flat)
 
 Our five-person team built a JavaFX app to help households understand their electricity use. I built a chart that compares the household’s energy mix with the grid’s, added a solar forecast panel and wrote JUnit tests for the insights engine.
 
@@ -46,19 +50,19 @@ I used AI coding assistants extensively to build and refine these three prototyp
 
 ### [Client Finder](https://github.com/adiboioioi/client-finder-demo) · Lead review dashboard
 
-![Node.js](https://img.shields.io/badge/Node.js-486F94?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-475569?style=flat)
+![Node.js](https://img.shields.io/badge/Node.js-366A31?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-795900?style=flat)
 
 What puts one lead ahead of another? [Try the dashboard](https://adiboioioi.github.io/client-finder-demo/) to filter fictional leads, inspect the website audit behind each score and preview a proposed redesign. The repository includes tests for scoring, filters and HTTP routes.
 
 ### [Days Together](https://github.com/adiboioioi/days-together-portfolio) · Photo journal
 
-![Android](https://img.shields.io/badge/Android-486F94?style=flat) ![Java](https://img.shields.io/badge/Java-486F94?style=flat)
+![Android](https://img.shields.io/badge/Android-147652?style=flat) ![Java](https://img.shields.io/badge/Java-A33F20?style=flat)
 
 A bilingual photo journal that keeps entries on the device and protects backups with a passphrase. The walkthrough uses fictional entries, and the Java excerpts show how the app handles photo selection, storage and backups.
 
 ### [Spotify Mini Player](https://github.com/adiboioioi/spotify-mini-player-android) · Android playback controls
 
-![Kotlin](https://img.shields.io/badge/Kotlin-486F94?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-475569?style=flat)
+![Kotlin](https://img.shields.io/badge/Kotlin-683EB4?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2457B2?style=flat)
 
 An unofficial Android remote for Spotify. The controls reflow when you rotate the phone, and the background adapts to the album artwork. Playback runs through Spotify’s App Remote SDK.
 
