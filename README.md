@@ -44,13 +44,13 @@ Our five-person team built a JavaFX app to help households understand their elec
 
 [My 46 project commits](https://github.com/adiboioioi/Lumen/commits/66f308e5696cbd751fcc62b15d7ac7104bfb007d/?author=adiboioioi) · [Energy mix chart](https://github.com/adiboioioi/Lumen/commit/c61a5cef2b685602c59c32e9d3671c7eeb3f5ce6) · [Solar forecast](https://github.com/adiboioioi/Lumen/commit/2620b3bcacd1f942326c39b67a15ad23693165a9) · [JUnit tests](https://github.com/adiboioioi/Lumen/commit/075ece7a951f8f4b7e17a224a3900f9de230f288)
 
-### Tortoise · RDF query language interpreter
+### [Tortoise](https://github.com/adiboioioi/tortoise) · RDF query language interpreter
 
 ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat) ![Alex](https://img.shields.io/badge/Alex-495D75?style=flat) ![Happy](https://img.shields.io/badge/Happy-495D75?style=flat)
 
 Our University of Southampton team built a Haskell interpreter that queries RDF graphs stored in Turtle files. I wrote the first lexer and parser with Alex and Happy, generalized the `MAX` and `INFER` graph operations, and wrote five example queries with Turtle test data. I authored 18 commits in the original project, including one merge.
 
-[Project repository (private)](https://github.com/adiboioioi/tortoise)
+[My 18 project commits](https://github.com/adiboioioi/tortoise/commits/0b4b2348afff4d619387aadaed4d8c96c229ab21/?author=adiboioioi) · [Happy grammar](https://github.com/adiboioioi/tortoise/commit/588903391ca80f2d2c85839ba83c7db998144218) · [Graph operations](https://github.com/adiboioioi/tortoise/commit/3293a76290db58b082638d26bc96e9999dcd3862) · [Example queries](https://github.com/adiboioioi/tortoise/commit/0b4b2348afff4d619387aadaed4d8c96c229ab21)
 
 ## Personal projects
 
