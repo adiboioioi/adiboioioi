@@ -54,7 +54,13 @@ Our University of Southampton team built a Haskell interpreter that queries RDF 
 
 ## Personal projects
 
-I used AI coding assistants extensively to build and refine these three prototypes.
+I used AI coding assistants extensively to build and refine these tools and prototypes.
+
+### [Evidence-Led Job Search OS](https://github.com/adiboioioi/evidence-led-job-search-os) · Hybrid job-search automation
+
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat) ![Gmail API](https://img.shields.io/badge/Gmail%20API-EA4335?style=flat) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-181717?style=flat)
+
+A zero-fluff job-search workflow that pairs reusable SKILL.md agent instructions with a Google Apps Script backend. Routine Gmail deduplication, noise filtering and 304 ETag vacancy caching run deterministically for free, while ambiguous emails and material changes route through a private Google Sheets queue with 24 mocked regression tests.
 
 ### [Client Finder](https://github.com/adiboioioi/client-finder-demo) · Lead review dashboard
 
