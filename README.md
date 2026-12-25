@@ -1,4 +1,4 @@
-# Chi Yin Ning (Adrian)
+# Adrian Ning
 
 ![Prompt engineering + AI-assisted development](https://readme-typing-svg.demolab.com/?font=Fira%20Code&size=17&duration=2800&color=5287C4&repeat=false&vCenter=true&width=490&height=32&lines=Prompt%20engineering%20%2B%20AI-assisted%20development)
 
