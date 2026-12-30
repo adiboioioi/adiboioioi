@@ -2,7 +2,7 @@
 
 ![Prompt engineering + AI-assisted development](https://readme-typing-svg.demolab.com/?font=Fira%20Code&size=17&duration=2800&color=5287C4&repeat=false&vCenter=true&width=490&height=32&lines=Prompt%20engineering%20%2B%20AI-assisted%20development)
 
-I study Computer Science with Artificial Intelligence (MEng) at the University of Southampton. I build Android apps and web tools, and I’m interested in how coding agents can help me test ideas quickly.
+I study Computer Science with Artificial Intelligence (MEng) at the University of Southampton. I build Windows utilities, Android apps, and web tools, and I’m interested in how coding agents can help me test ideas quickly.
 
 At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and reconciled around 100 asset records in ServiceNow.
 
@@ -23,6 +23,7 @@ At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and re
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="40" height="40">
   <img src="https://cdn.simpleicons.org/ollama/181717/white" alt="Ollama" title="Ollama" width="40" height="40">
   <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="40" height="40">
+  <img src="https://skillicons.dev/icons?i=rust" alt="Rust" title="Rust" width="40" height="40">
 </p>
 
 ### IDEs and tools I like
@@ -35,6 +36,48 @@ At LINK Asset Management, I helped migrate about 70 devices to Windows 11 and re
   <source media="(prefers-color-scheme: dark)" srcset="https://adiboioioi.github.io/adiboioioi/contribution-snake-dark.svg">
   <img src="https://adiboioioi.github.io/adiboioioi/contribution-snake.svg" width="100%" alt="Animated snake crossing my GitHub contribution grid">
 </picture>
+
+## Personal projects
+
+I used AI coding assistants extensively to build, stress-test, and refine these tools and prototypes.
+
+### [Find Files](https://github.com/adiboioioi/find-files) · Spotlight-style Windows file search
+
+![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat) ![Windows 11](https://img.shields.io/badge/Windows%2011-0A6B5C?style=flat) ![Portable 1.06 MB](https://img.shields.io/badge/Portable-1.06%20MB-141A16?style=flat) ![CI Passing](https://img.shields.io/github/actions/workflow/status/adiboioioi/find-files/ci.yml?branch=main&style=flat&label=CI&color=0A6B5C)
+
+A portable, zero-dependency file and folder search app for Windows 11 with typo-tolerant matching, live drive watching, and a clean dark preview popup. Benchmarked on ~1.2M local entries (**3,694 ms → 71 ms** across 10 queries, **1,135 MB → 159 MB** peak RAM during saves, **0% idle CPU** and **0 idle disk I/O**), with 26 published releases (`v1.0.0` to `v2.11.1`).
+
+<a href="https://github.com/adiboioioi/find-files">
+  <img src="https://raw.githubusercontent.com/adiboioioi/find-files/main/docs/screenshots/search.png" alt="Find Files search popup with grouped results and preview pane" width="520">
+</a>
+
+[Download v2.11.1](https://github.com/adiboioioi/find-files/releases/tag/v2.11.1) · [All 26 releases](https://github.com/adiboioioi/find-files/releases) · [Source & benchmarks](https://github.com/adiboioioi/find-files)
+
+### [Client Finder](https://github.com/adiboioioi/client-finder-demo) · Lead review dashboard
+
+![Node.js](https://img.shields.io/badge/Node.js-366A31?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-795900?style=flat)
+
+What puts one lead ahead of another? [Try the dashboard](https://adiboioioi.github.io/client-finder-demo/) to filter fictional leads, inspect the website audit behind each score and preview a proposed redesign. The repository includes tests for scoring, filters and HTTP routes.
+
+### [Days Together](https://github.com/adiboioioi/days-together-portfolio) · Photo journal
+
+![Android](https://img.shields.io/badge/Android-147652?style=flat) ![Java](https://img.shields.io/badge/Java-A33F20?style=flat)
+
+A bilingual photo journal that keeps entries on the device and protects backups with a passphrase. The walkthrough uses fictional entries, and the Java excerpts show how the app handles photo selection, storage and backups.
+
+### [Evidence-Led Job Search OS](https://github.com/adiboioioi/evidence-led-job-search-os) · Hybrid job-search automation
+
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat) ![Gmail API](https://img.shields.io/badge/Gmail%20API-EA4335?style=flat) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-181717?style=flat)
+
+A zero-fluff job-search workflow that pairs reusable SKILL.md agent instructions with a Google Apps Script backend. Routine Gmail deduplication, noise filtering and 304 ETag vacancy caching run deterministically for free, while ambiguous emails and material changes route through a private Google Sheets queue with 24 mocked regression tests.
+
+### [Spotify Mini Player](https://github.com/adiboioioi/spotify-mini-player-android) · Android playback controls
+
+![Kotlin](https://img.shields.io/badge/Kotlin-683EB4?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2457B2?style=flat)
+
+An unofficial Android remote for Spotify. The controls reflow when you rotate the phone, and the background adapts to the album artwork. Playback runs through Spotify’s App Remote SDK.
+
+## University team projects
 
 ### [Lumen](https://github.com/adiboioioi/Lumen) · Home energy dashboard
 
@@ -50,35 +93,7 @@ Our five-person team built a JavaFX app to help households understand their elec
 
 Our University of Southampton team built a Haskell interpreter that queries RDF graphs stored in Turtle files. I wrote the first lexer and parser with Alex and Happy, generalized the `MAX` and `INFER` graph operations, and wrote five example queries with Turtle test data. I authored 18 commits in the original project, including one merge.
 
-[My 18 project commits](https://github.com/adiboioioi/tortoise/commits/0b4b2348afff4d619387aadaed4d8c96c229ab21/?author=adiboioioi) · [Happy grammar](https://github.com/adiboioioi/tortoise/commit/588903391ca80f2d2c85839ba83c7db998144218) · [Graph operations](https://github.com/adiboioioi/tortoise/commit/3293a76290db58b082638d26bc96e9999dcd3862) · [Example queries](https://github.com/adiboioioi/tortoise/commit/0b4b2348afff4d619387aadaed4d8c96c229ab21)
-
-## Personal projects
-
-I used AI coding assistants extensively to build and refine these tools and prototypes.
-
-### [Evidence-Led Job Search OS](https://github.com/adiboioioi/evidence-led-job-search-os) · Hybrid job-search automation
-
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat) ![Gmail API](https://img.shields.io/badge/Gmail%20API-EA4335?style=flat) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-181717?style=flat)
-
-A zero-fluff job-search workflow that pairs reusable SKILL.md agent instructions with a Google Apps Script backend. Routine Gmail deduplication, noise filtering and 304 ETag vacancy caching run deterministically for free, while ambiguous emails and material changes route through a private Google Sheets queue with 24 mocked regression tests.
-
-### [Client Finder](https://github.com/adiboioioi/client-finder-demo) · Lead review dashboard
-
-![Node.js](https://img.shields.io/badge/Node.js-366A31?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-795900?style=flat)
-
-What puts one lead ahead of another? [Try the dashboard](https://adiboioioi.github.io/client-finder-demo/) to filter fictional leads, inspect the website audit behind each score and preview a proposed redesign. The repository includes tests for scoring, filters and HTTP routes.
-
-### [Days Together](https://github.com/adiboioioi/days-together-portfolio) · Photo journal
-
-![Android](https://img.shields.io/badge/Android-147652?style=flat) ![Java](https://img.shields.io/badge/Java-A33F20?style=flat)
-
-A bilingual photo journal that keeps entries on the device and protects backups with a passphrase. The walkthrough uses fictional entries, and the Java excerpts show how the app handles photo selection, storage and backups.
-
-### [Spotify Mini Player](https://github.com/adiboioioi/spotify-mini-player-android) · Android playback controls
-
-![Kotlin](https://img.shields.io/badge/Kotlin-683EB4?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2457B2?style=flat)
-
-An unofficial Android remote for Spotify. The controls reflow when you rotate the phone, and the background adapts to the album artwork. Playback runs through Spotify’s App Remote SDK.
+[My 18 project commits](https://github.com/adiboioioi/tortoise/commits/0b4b2348afff4d619387aadaed4d8c96c229ab21/?author=adiboioioi) · [Happy grammar](https://github.com/adiboioioi/tortoise/commit/588903391ca80f2d2c85839ba83c7db998144218) · [Graph operations](https://github.com/adiboioioi/tortoise/commit/3293a76290db58b082638d26bc96e999dcd3862) · [Example queries](https://github.com/adiboioioi/tortoise/commit/0b4b2348afff4d619387aadaed4d8c96c229ab21)
 
 ---
 
