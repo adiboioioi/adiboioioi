@@ -91,9 +91,3 @@ Our five-person team built a JavaFX app to help households understand their elec
 Our University of Southampton team built a Haskell interpreter that queries RDF graphs stored in Turtle files. I wrote the first lexer and parser with Alex and Happy, generalized the `MAX` and `INFER` graph operations, and wrote five example queries with Turtle test data. I authored 18 commits in the original project, including one merge.
 
 [My 18 project commits](https://github.com/adiboioioi/tortoise/commits/0b4b2348afff4d619387aadaed4d8c96c229ab21/?author=adiboioioi) · [Happy grammar](https://github.com/adiboioioi/tortoise/commit/588903391ca80f2d2c85839ba83c7db998144218) · [Graph operations](https://github.com/adiboioioi/tortoise/commit/3293a76290db58b082638d26bc96e999dcd3862) · [Example queries](https://github.com/adiboioioi/tortoise/commit/0b4b2348afff4d619387aadaed4d8c96c229ab21)
-
----
-
-**[Chaos Composer](https://github.com/adiboioioi/ChaosComposer)** ![In development](https://img.shields.io/badge/In%20development-486F94?style=flat)
-
-In this university project, our team is building a multiplayer music game. Players take turns remixing a beat in the browser, then replay each version to hear what changed.
