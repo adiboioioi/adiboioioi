@@ -47,9 +47,6 @@ I used AI coding assistants extensively to build, stress-test, and refine these 
 
 A portable, zero-dependency file and folder search app for Windows 11 with typo-tolerant matching, live drive watching, and a clean dark preview popup. Benchmarked on ~1.2M local entries (**3,694 ms → 71 ms** across 10 queries, **1,135 MB → 159 MB** peak RAM during saves, **0% idle CPU** and **0 idle disk I/O**), with 26 published releases (`v1.0.0` to `v2.11.1`).
 
-<a href="https://github.com/adiboioioi/find-files">
-  <img src="https://raw.githubusercontent.com/adiboioioi/find-files/main/docs/screenshots/search.png" alt="Find Files search popup with grouped results and preview pane" width="520">
-</a>
 
 [Download v2.11.1](https://github.com/adiboioioi/find-files/releases/tag/v2.11.1) · [All 26 releases](https://github.com/adiboioioi/find-files/releases) · [Source & benchmarks](https://github.com/adiboioioi/find-files)
 
