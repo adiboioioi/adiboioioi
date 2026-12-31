@@ -45,10 +45,10 @@ I used AI coding assistants extensively to build, stress-test, and refine these 
 
 ![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat) ![Windows 11](https://img.shields.io/badge/Windows%2011-0A6B5C?style=flat) ![Portable 1.06 MB](https://img.shields.io/badge/Portable-1.06%20MB-141A16?style=flat) ![CI Passing](https://img.shields.io/github/actions/workflow/status/adiboioioi/find-files/ci.yml?branch=main&style=flat&label=CI&color=0A6B5C)
 
-A portable, zero-dependency file and folder search app for Windows 11 with typo-tolerant matching, live drive watching, and a clean dark preview popup. Benchmarked on ~1.2M local entries (**3,694 ms → 71 ms** across 10 queries, **1,135 MB → 159 MB** peak RAM during saves, **0% idle CPU** and **0 idle disk I/O**), with 27 published releases (`v1.0.0` to `v2.11.2`).
+A portable, zero-dependency file and folder search app for Windows 11 with typo-tolerant matching, live drive watching, and a clean dark preview popup. Benchmarked on ~1.2M local entries (**3,694 ms → 71 ms** across 10 queries, **1,135 MB → 159 MB** peak RAM during saves, **0% idle CPU** and **0 idle disk I/O**), with 29 published releases (`v1.0.0` to `v2.11.4`).
 
 
-[Download v2.11.2](https://github.com/adiboioioi/find-files/releases/tag/v2.11.2) · [All 27 releases](https://github.com/adiboioioi/find-files/releases) · [Source & benchmarks](https://github.com/adiboioioi/find-files)
+[Download v2.11.4](https://github.com/adiboioioi/find-files/releases/tag/v2.11.4) · [All 29 releases](https://github.com/adiboioioi/find-files/releases) · [Source & benchmarks](https://github.com/adiboioioi/find-files)
 
 ### [Client Finder](https://github.com/adiboioioi/client-finder-demo) · Lead review dashboard
 
